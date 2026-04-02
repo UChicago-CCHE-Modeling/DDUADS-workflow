@@ -2,18 +2,20 @@
 # DDUADS-workflow
 
 ## Project summary
-Minimal workflow for the analyses in the paper: Uncertainty Aware Decision Support with Computationally Expensive Simulation Models: A Case Study of HIV Intervention Scenarios
+Minimal workflow for the analyses in the paper - Uncertainty Aware Decision Support with Computationally Expensive Simulation Models: A Case Study of HIV Intervention Scenarios
 
 ## Repository layout
-- scripts/
-  - 01-causal.R
-  - 02-morris.R
-  - 03-calibration.py
-  - 04-surrogate.R
-- data/                 (raw and/or processed inputs)
-- results/              (figures, tables, model artifacts, logs)
-- docs/       (paper draft, figures referenced in manuscript)
-- README.md
+- [scripts/](scripts/)
+  - [01-causal.R](scripts/01-causal.R)
+  - [02-morris.R](scripts/02-morris.R)
+  - [03-calibration.py](scripts/03-calibration.py)
+  - [04-surrogate.R](scripts/04-surrogate.R)
+- [data/](data/)
+  - [posterior_samples_100.csv](data/posterior_samples_100.csv)
+- [results/](results/)
+  - [predicted_incidence_heatmap_with_uncertainty_wsc.png](results/predicted_incidence_heatmap_with_uncertainty_wsc.png)
+- [docs/](docs/)
+- [README.md](README.md)
 
 ## High-level overview of each script
 - scripts/01-causal.R
