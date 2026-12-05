@@ -5,6 +5,7 @@ Companion code and data for the paper
 > **Uncertainty Aware Decision Support with Computationally Expensive Simulation
 > Models: A Case Study of HIV Intervention Scenarios**
 > To be presented at the *Winter Simulation Conference (WSC) 2026*.
+> Preprint: [medRxiv (PDF)](https://www.medrxiv.org/content/10.64898/2026.04.15.26350970v1.full.pdf)
 
 The repository reproduces the analysis workflow and figures of the paper. An
 expensive agent-based HIV epidemic model is screened for influential inputs,
